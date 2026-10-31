@@ -1,5 +1,5 @@
 # 【哔哩哔哩】按键禁用 · Bilibili Key Blocker
-[![version](https://img.shields.io/badge/version-0.1.1-00aeec)](https://github.com/cgy141514/bilibili-key-blocker/releases)
+[![version](https://img.shields.io/badge/version-0.1.2-00aeec)](https://github.com/cgy141514/bilibili-key-blocker/releases)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![userscript](https://img.shields.io/badge/userscript-Tampermonkey%20%7C%20Violentmonkey%20%7C%20ScriptCat-orange)](https://github.com/cgy141514/bilibili-key-blocker)
 [![安装](https://img.shields.io/badge/点击安装-bilibili--key--blocker.user.js-00aeec?logo=javascript)](https://raw.githubusercontent.com/cgy141514/bilibili-key-blocker/main/bilibili-key-blocker.user.js)
@@ -158,6 +158,10 @@ bilibili-key-blocker/
 ## 更新日志
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+### v0.1.2 — 2026-10-31
+
+- 修复：黑夜模式下滚动条、滚动条轨道及相邻容器背景仍为白色的问题。现在面板按主题显式声明 `color-scheme` 并自定义滚动条配色（Firefox 的 `scrollbar-color` 与 Chrome / Safari 的 `::-webkit-scrollbar`），滚动条始终与面板主题一致，不再受 B 站页面深浅色影响。
 
 ### v0.1.1 — 2026-10-07
 

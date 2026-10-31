@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         【哔哩哔哩】按键禁用
 // @name:en      Bilibili Key Blocker
-// @version      0.1.1
+// @version      0.1.2
 // @description  按需禁用 B 站播放页快捷键（Q/W/E/R/G、空格、方向键、Esc、F、Enter 等 20 项）；页面内可折叠设置面板，支持白天/黑夜/跟随系统主题
 // @description:en  Block any Bilibili player shortcut you want (Q/W/E/R/G, Space, arrows, Esc, F, Enter … 20 keys) with a collapsible in-page settings panel and light/dark/system themes.
 // @icon         https://static.hdslb.com/images/favicon.ico
@@ -234,6 +234,26 @@
   box-shadow: var(--shadow);
   overflow: hidden;
 }
+/* 黑夜主题滚动条：显式声明 color-scheme 并自定义滚动条/轨道/周边配色，
+   避免面板为黑色、宿主页面为浅色时原生滚动条仍是白色（含 Firefox 的 scrollbar-color
+   与 Chrome/Safari 的 ::-webkit-scrollbar）。 */
+.panel[data-theme="dark"] {
+  color-scheme: dark;
+}
+.panel[data-theme="dark"] .bd {
+  scrollbar-color: rgba(255, 255, 255, .3) rgba(255, 255, 255, .06); /* 滑块 / 轨道 */
+  scrollbar-width: thin;
+}
+.panel[data-theme="dark"] .bd::-webkit-scrollbar { width: 10px; height: 10px; }
+.panel[data-theme="dark"] .bd::-webkit-scrollbar-track { background: rgba(255, 255, 255, .06); }
+.panel[data-theme="dark"] .bd::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, .3);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.panel[data-theme="dark"] .bd::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, .46); }
+
 .panel[data-theme="light"] {
   --bg: rgba(255, 255, 255, .98);
   --fg: #18191c;
@@ -243,7 +263,22 @@
   --hover: rgba(0, 0, 0, .08);
   --head: rgba(0, 0, 0, .04);
   --shadow: 0 10px 28px rgba(0, 0, 0, .18);
+  /* 面板为浅色、宿主页面为深色时，同样要锁定滚动条配色 */
+  color-scheme: light;
 }
+.panel[data-theme="light"] .bd {
+  scrollbar-color: rgba(0, 0, 0, .3) rgba(0, 0, 0, .06);
+  scrollbar-width: thin;
+}
+.panel[data-theme="light"] .bd::-webkit-scrollbar { width: 10px; height: 10px; }
+.panel[data-theme="light"] .bd::-webkit-scrollbar-track { background: rgba(0, 0, 0, .06); }
+.panel[data-theme="light"] .bd::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, .3);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.panel[data-theme="light"] .bd::-webkit-scrollbar-thumb:hover { background: rgba(0, 0, 0, .46); }
 .hd { display: flex; align-items: center; gap: 6px; padding: 8px 10px; cursor: move; background: var(--head); }
 .fold { width: 14px; text-align: center; cursor: pointer; color: var(--muted); font-size: 11px; }
 .fold:hover { color: var(--fg); }
