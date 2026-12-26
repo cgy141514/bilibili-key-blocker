@@ -1,6 +1,6 @@
 # 【哔哩哔哩】按键禁用 · Bilibili Key Blocker
-[![version](https://img.shields.io/badge/version-0.1.2-00aeec)](https://github.com/cgy141514/bilibili-key-blocker/releases)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![version](https://img.shields.io/badge/version-0.1.3-00aeec)](https://github.com/cgy141514/bilibili-key-blocker/releases)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![userscript](https://img.shields.io/badge/userscript-Tampermonkey%20%7C%20Violentmonkey%20%7C%20ScriptCat-orange)](https://github.com/cgy141514/bilibili-key-blocker)
 [![安装](https://img.shields.io/badge/点击安装-bilibili--key--blocker.user.js-00aeec?logo=javascript)](https://raw.githubusercontent.com/cgy141514/bilibili-key-blocker/main/bilibili-key-blocker.user.js)
 
