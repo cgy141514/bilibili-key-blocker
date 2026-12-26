@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         【哔哩哔哩】按键禁用
 // @name:en      Bilibili Key Blocker
-// @version      0.1.2
+// @version      0.1.3
 // @description  按需禁用 B 站播放页快捷键（Q/W/E/R/G、空格、方向键、Esc、F、Enter 等 20 项）；页面内可折叠设置面板，支持白天/黑夜/跟随系统主题
 // @description:en  Block any Bilibili player shortcut you want (Q/W/E/R/G, Space, arrows, Esc, F, Enter … 20 keys) with a collapsible in-page settings panel and light/dark/system themes.
 // @icon         https://static.hdslb.com/images/favicon.ico
@@ -21,9 +21,11 @@
 // @downloadURL  https://raw.githubusercontent.com/cgy141514/bilibili-key-blocker/main/bilibili-key-blocker.user.js
 // @updateURL    https://raw.githubusercontent.com/cgy141514/bilibili-key-blocker/main/bilibili-key-blocker.user.js
 // @author       cgy141514
-// @license      MIT
+// @license      LicenseRef-MITNC-1.1 (MIT + No Capture License, see LICENSE)
 // @copyright    2026, cgy141514
 // ==/UserScript==
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 
 /**
  * B 站按键禁用
